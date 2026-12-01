@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Портфоліо дизайнера | Ловчикова Антоніна</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Unbounded:wght@600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <a href="#hero" class="logo">DESIGNER PORTFOLIO</a>
+        <nav>
+            <ul>
+                <li><a href="#hero">Головна</a></li>
+                <li><a href="#works">Роботи</a></li>
+                <li><a href="#about">Про мене</a></li>
+                <li><a href="#contact">Контакти</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero">
+            <h1>ЛОВЧИКОВА АНТОНІНА — Графічний & Motion дизайнер</h1>
+            <p>Спеціалізуюся на розробці дизайну друкованої продукції, багатосторінкових видань та створенні анімованої графіки для цифрових платформ. Втілюю ідеї у виразні візуальні форми.</p>
+            <a href="#works">Переглянути роботи</a>
+            <figure>
+                <img src="images/аватар.jpg" alt="Аватар або портрет дизайнера Ловчикової Антоніни">
+            </figure>
+        </section>
+
+        <section id="works">
+            <h2>Вибрані проєкти</h2>
+            
+            <!-- ДОДАНО: батьківський контейнер сітки (майбутній Flex-контейнер) -->
+            <div class="portfolio-grid">
+                <!-- Картка 1 (збережено твої фото, alt і назву + ДОДАНО опис, теги та кнопку) -->
+                <article class="project-card">
+                    <figure class="card-image"> <!-- ДОДАНО клас card-image -->
+                        <img src="images/айдентика кав'ярні.jpg" alt="Дизайн пакування та айдентика кав'ярні">
+                        <!-- ЗМІНЕНО: замість <figcaption>Категорія</figcaption> додано бейдж категорії -->
+                        <span class="category-badge">Брендинг</span>
+                    </figure>
+                    <!-- ДОДАНО: текстовий блок із описом, тегами та кнопкою -->
+                    <div class="card-content">
+                        <h3>Айдентика кав'ярні</h3>
+                        <p>Розробка фірмового знаку та пакування для кав'ярні з підготовкою макетів до друку.</p>
+                        <div class="tech-tags">
+                            <span>Illustrator</span>
+                            <span>Photoshop</span>
+                        </div>
+                        <a href="#contact" class="btn btn-card">Детальніше про кейс &rarr;</a>
+                    </div>
+                </article>
+
+                <!-- Картка 2 -->
+                <article class="project-card">
+                    <figure class="card-image"> <!-- ДОДАНО клас card-image -->
+                        <img src="images/3d плакат.jpg" alt="3D-арт плакат у світло-сірих тонах">
+                        <span class="category-badge">3D / Постер</span> <!-- ЗМІНЕНО -->
+                    </figure>
+                    <div class="card-content"> <!-- ДОДАНО -->
+                        <h3>3D-арт плакат</h3>
+                        <p>Світлотіньова композиція, робота з фактурою та рендер плаката у світло-сірій гамі.</p>
+                        <div class="tech-tags">
+                            <span>Blender</span>
+                            <span>Photoshop</span>
+                        </div>
+                        <a href="#contact" class="btn btn-card">Детальніше про кейс &rarr;</a>
+                    </div>
+                </article>
+
+                <!-- Картка 3 -->
+                <article class="project-card">
+                    <figure class="card-image"> <!-- ДОДАНО клас card-image -->
+                        <img src="images/макет журналу.jpg" alt="Макет багатосторінкового журналу">
+                        <span class="category-badge">Поліграфія</span> <!-- ЗМІНЕНО -->
+                    </figure>
+                    <div class="card-content"> <!-- ДОДАНО -->
+                        <h3>Макет журналу</h3>
+                        <p>Багатосторінкова верстка видання з модульною сіткою, типографічною ієрархією та додрукарською перевіркою макету.</p>
+                        <div class="tech-tags">
+                            <span>InDesign</span>
+                            <span>Typography</span>
+                        </div>
+                        <a href="#contact" class="btn btn-card">Детальніше про кейс &rarr;</a>
+                    </div>
+                </article>
+
+                <!-- Картка 4 -->
+                <article class="project-card">
+                    <figure class="card-image"> <!-- ДОДАНО клас card-image -->
+                        <img src="images/3d модель ресторану.jpg" alt="3D-модель інтер'єру ресторану">
+                        <span class="category-badge">3D Візуалізація</span> <!-- ЗМІНЕНО -->
+                    </figure>
+                    <div class="card-content"> <!-- ДОДАНО -->
+                        <h3>3D-модель ресторану</h3>
+                        <p>Просторова візуалізація інтер'єру з акцентом на освітлення та матеріали.</p>
+                        <div class="tech-tags">
+                            <span>Blender</span>
+                            <span>Lighting</span>
+                        </div>
+                        <a href="#contact" class="btn btn-card">Детальніше про кейс &rarr;</a>
+                    </div>
+                </article>
+
+                <!-- Картка 5 -->
+                <article class="project-card">
+                    <figure class="card-image"> <!-- ДОДАНО клас card-image -->
+                        <img src="images/макет сайту.jpg" alt="Макет сучасного вебсайту портфоліо">
+                        <span class="category-badge">UI/UX</span> <!-- ЗМІНЕНО -->
+                    </figure>
+                    <div class="card-content"> <!-- ДОДАНО -->
+                        <h3>Макет сайту</h3>
+                        <p>Проєктування структури сторінок, адаптивних екранів та візуальної системи сучасного портфоліо.</p>
+                        <div class="tech-tags">
+                            <span>Figma</span>
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                        </div>
+                        <a href="#contact" class="btn btn-card">Детальніше про кейс &rarr;</a>
+                    </div>
+                </article>
+
+                <!-- Картка 6 -->
+                <article class="project-card">
+                    <figure class="card-image"> 
+                        <img src="images/пак наліпок.jpg" alt="Дизайн паків наліпок та стікерпаку">
+                        <span class="category-badge">Ілюстрація</span> <!-- ЗМІНЕНО -->
+                    </figure>
+                    <div class="card-content"> <!-- ДОДАНО -->
+                        <h3>Дизайн паків наліпок</h3>
+                        <p>Серія графічних стікерів із контуром під плотерну порізку та яскравими персонажами.</p>
+                        <div class="tech-tags">
+                            <span>Illustrator</span>
+                            <span>P5.js</span>
+                        </div>
+                        <a href="#contact" class="btn btn-card">Детальніше про кейс &rarr;</a>
+                    </div>
+                </article>
+            </div> 
+        </section>
+
+        <section id="about">
+            <h2>Про мене</h2>
+            <p>Маю 2 роки практичного досвіду у сфері графічного дизайну та створення вебінтерфейсів. Починала кар'єру на фрилансі, де виконала 7 індивідуальних замовлень із розробки айдентики, логотипів та верстки друкованих видань. Зараз працюю молодшою UI/UX дизайнеркою у креативному бюро «InnovateLab», де вже розробила 8 інтерактивних макетів сайтів та мобільних застосунків, довівши загальну кількість своїх проєктів до 15.</p>
+            
+            <h3>Професійні навички</h3>
+            <ul>
+                <li>Photoshop</li>
+                <li>Illustrator</li>
+                <li>InDesign</li>
+                <li>Blender</li>
+                <li>P5.js</li>
+                <li>HTML5/CSS3</li>
+            </ul>
+        </section>
+
+        <section id="contact">
+            <h2>Зв'язатися зі мною</h2>
+            <p>Відкрита до нових проєктів, співпраці та цікавих ідей. Напишіть мені, і ми обговоримо деталі!</p>
+            
+            <address>
+                <p>Email: <a href="mailto:antonina.design@gmail.com">antonina.design@gmail.com</a></p>
+                <p>Профілі: <a href="https://behance.net" target="_blank">Behance</a> | <a href="https://dribbble.com" target="_blank">Dribbble</a> | <a href="https://linkedin.com" target="_blank">LinkedIn</a></p>
+            </address>
+
+            <form id="feedback-form">
+                <div>
+                    <label for="uname">Ім'я</label>
+                    <input type="text" id="uname" name="uname" required>
+                </div>
+                <div>
+                    <label for="uemail">Email</label>
+                    <input type="email" id="uemail" name="uemail" required>
+                </div>
+                <div>
+                    <label for="umessage">Повідомлення</label>
+                    <textarea id="umessage" name="umessage" rows="4" required></textarea>
+                </div>
+                <button type="submit">Надіслати</button>
+            </form>
+        </section>
+    </main>
+
+   <footer>
+        <p>&copy; 2026 Ловчикова Антоніна. Всі права захищено.</p>
+        <a href="#hero">Вгору &uarr;</a>
+    </footer>
+
+</body>
+</html>
